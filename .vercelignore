@@ -1,0 +1,17 @@
+# Dependencies & build artifacts (Vercel runs installCommand & buildCommand remotely)
+node_modules
+**/node_modules
+frontend/dist
+.vercel
+.git
+
+# Environment secrets - NEVER upload local .env files via Vercel CLI
+.env
+**/.env
+.env.local
+**/.env.local
+.env.*.local
+**/.env.*.local
+frontend/.env.development
+frontend/.env.production
+*.log
